@@ -14,7 +14,7 @@ A full-stack e-commerce fashion store built with **React + Spring Boot + MySQL**
 
 Displays all available products
 
-<img src="trendify-frontend/products.png" width="400"/>
+<img src="trendify-frontend/screenshots/products.png" width="400"/>
 
 </td>
 <td align="center">
@@ -23,7 +23,7 @@ Displays all available products
 
 User-friendly browsing interface
 
-<img src="trendify-frontend/customerview.png" width="400"/>
+<img src="trendify-frontend/screenshots/customerview.png" width="400"/>
 
 </td>
 </tr>
@@ -35,7 +35,7 @@ User-friendly browsing interface
 
 Selected items with total price
 
-<img src="trendify-frontend/cart.png" width="400"/>
+<img src="trendify-frontend/screenshots/cart.png" width="400"/>
 
 </td>
 <td align="center">
@@ -44,7 +44,7 @@ Selected items with total price
 
 Enter details & place order
 
-<img src="trendify-frontend/checkout.png" width="400"/>
+<img src="trendify-frontend/screenshots/checkout.png" width="400"/>
 
 </td>
 </tr>
@@ -56,7 +56,7 @@ Enter details & place order
 
 Overview of system activity
 
-<img src="trendify-frontend/admindashboard.png" width="400"/>
+<img src="trendify-frontend/screenshots/admindashboard.png" width="400"/>
 
 </td>
 <td align="center">
@@ -65,7 +65,7 @@ Overview of system activity
 
 Manage products easily
 
-<img src="trendify-frontend/adminproductmanagement.png" width="400"/>
+<img src="trendify-frontend/screenshots/adminproductmanagement.png" width="400"/>
 
 </td>
 </tr>
@@ -77,7 +77,7 @@ Manage products easily
 
 Control stock levels
 
-<img src="trendify-frontend/admininventorymanagement.png" width="400"/>
+<img src="trendify-frontend/screenshots/admininventorymanagement.png" width="400"/>
 
 </td>
 <td align="center">
@@ -86,7 +86,7 @@ Control stock levels
 
 Full system control
 
-<img src="trendify-frontend/superadmindashboard.png" width="400"/>
+<img src="trendify-frontend/screenshots/superadmindashboard.png" width="400"/>
 
 </td>
 </tr>
@@ -98,7 +98,7 @@ Full system control
 
 Manage admin accounts
 
-<img src="trendify-frontend/superadmin-adminmanagement.png" width="400"/>
+<img src="trendify-frontend/screenshots/superadmin-adminmanagement.png" width="400"/>
 
 </td>
 <td align="center">
@@ -107,7 +107,7 @@ Manage admin accounts
 
 View system insights
 
-<img src="trendify-frontend/superadmin-analytics.png" width="400"/>
+<img src="trendify-frontend/screenshots/superadmin-analytics.png" width="400"/>
 
 </td>
 </tr>
@@ -119,7 +119,7 @@ View system insights
 
 Manage categories
 
-<img src="trendify-frontend/superadmin-categorymanagement.png" width="400"/>
+<img src="trendify-frontend/screenshots/superadmin-categorymanagement.png" width="400"/>
 
 </td>
 <td align="center">
@@ -128,7 +128,7 @@ Manage categories
 
 Track all orders
 
-<img src="trendify-frontend/superadmin-ordermgnt.png" width="400"/>
+<img src="trendify-frontend/screenshots/superadmin-ordermngment.png" width="400"/>
 
 </td>
 </tr>
@@ -140,7 +140,7 @@ Track all orders
 
 Manage platform users
 
-<img src="trendify-frontend/superadmin-usersmanagement.png" width="400"/>
+<img src="trendify-frontend/screenshots/superadmin-usersmanagement.png" width="400"/>
 
 </td>
 </tr>
